@@ -1,4 +1,4 @@
-This event is sent when you defeat a Boss. You can use the argument `IsFinalBoss` to determine if this is the final boss of the game or not. Unlike [Run Win Event](Run_Win_Event.md) this event is only sent once per shard.
+This event is sent when you defeat a Boss. You can use the argument `IsFinalBoss` to determine if this is the final boss of the game or not. Unlike [Run Win Event](Run-Win-Event.md) this event is only sent once per shard.
 
 ## Available Event Arguments
 
