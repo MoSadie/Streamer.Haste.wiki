@@ -1,0 +1,22 @@
+This event is sent when you win a run/shard. Note this will be sent twice for any shard where you pick Keep Running, once on defeating the Boss and once again when you finish Keep Running.
+
+## Available Event Arguments
+
+| Name | Example | Description |
+|------|-------------| ------------------|
+| eventType | `RunWin` | The type of event. This will always be `RunWin` for this event. |
+| inRun | `True` | Whether the player is in a run or not. |
+| isEndless | `False` | Whether the run is configured to be endless. |
+| isKeepRunning | `False` | Whether the run is currently in the Keep Running state post-boss. |
+| shardId | `0` | The ID of the shard. Add one to get the shard number for shards 1-10. Endless Shard has a shardId of `100` |
+| seed | `1744746608` | The seed of the run. |
+| queuedNodeCount | `0` | The number of queued nodes in the current path. |
+| runTitle | `Forest 1` | The title of the run. |
+| lives | `3` | The number of lives remaining. |
+| maxLives | `3` | The maximum number of lives. |
+| currentLevel | `0` | The current level of the run. |
+| currentLevelType | `Boss` | The type of the current level. Values are `Default`, `Shop`, `Challenge`, `Encounter`, `Boss`, and `RestStop` |
+| currentHealth | `100` | The current health of the player. |
+| maxHealth | `100` | The maximum health of the player. |
+| currentEnergy | `0.126` | The current energy of the player. Note as of the first release of this mod it's best used for percentage of energy available. |
+| maxEnergy | `1` | The maximum energy of the player. Note as of the first release of this mod it's best used for percentage of energy available. |
