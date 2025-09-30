@@ -1,7 +1,5 @@
 This event is sent when you lose a run/shard.
 
-Note: leaving endless mode is *technically* a loss, so don't be surprised. You can use `isEndless` to determine if the run was endless or not.
-
 ## Available Event Arguments
 
 | Name | Example | Description |
